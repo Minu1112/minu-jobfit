@@ -1,0 +1,6 @@
+
+streamlit
+openai
+fpdf
+PyPDF2
+docx2txt
